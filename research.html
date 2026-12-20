@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Research · Mohammad Mahmoud</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Research by Mohammad Mahmoud: computable structure theory, Vaught's conjecture, evaluating machine reasoning, quantum annealing, and computing education. Full publication list.">
+<meta name="description" content="Research by Mohammad Mahmoud: computing education, computable structure theory and model theory, and evaluating machine reasoning. Full publication list.">
 <link rel="canonical" href="https://www.mmsquared.ca/research.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Research · Mohammad Mahmoud">
-<meta property="og:description" content="Computable structure theory, machine reasoning, and the publication list.">
+<meta property="og:description" content="Computing education, computable structure theory, machine reasoning, and the publication list.">
 <meta property="og:url" content="https://www.mmsquared.ca/research.html">
 <meta property="og:image" content="https://www.mmsquared.ca/img/headshot.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -34,36 +34,40 @@
 
 <header class="page-head">
   <h1>Research</h1>
-  <p class="lede">I am a logician by training. My own work is in computable structure theory and model theory; with student teams I work on how to evaluate machine reasoning, on quantum annealing, and on tools for teaching computation.</p>
+  <p class="lede">I am an educator first and a logician by training. In computing education, I study how students learn to read and write precise mathematics, and build tools that make computation concrete. My mathematical work is in computable structure theory and model theory; with student teams I also work on evaluating machine reasoning.</p>
 </header>
 
 <section class="section" aria-labelledby="areasH">
   <h2 id="areasH">Areas</h2>
   <ul class="entries">
-    <li><span class="t">Computable structure theory</span><span>How much computational power does it take to find an isomorphism between two copies of a countable structure, and how complex must a sentence be to describe the structure completely? My thesis studied degrees of categoricity and the isomorphism problem; current work with M. Mirabi studies the Scott complexity of trees of finite rank.</span></li>
-    <li><span class="t">Vaught’s conjecture</span><span>A countable complete theory has either countably many or continuum many countable models, up to isomorphism, or so the conjecture says. I first worked on it in my MSc thesis through cylindric algebra; a 2026 preprint studies the structure of minimal counterexamples. It does not settle the conjecture.</span></li>
-    <li><span class="t">Evaluating machine reasoning</span><span>Benchmarks whose answer keys come from running a verified toolchain, not from someone’s judgement: for example, asking language models to act as interpreters for programs in a student-built language, where every correct answer is produced by execution. The pilot is complete; scaling it up is next.</span></li>
-    <li><span class="t">Quantum annealing</span><span>Formulations of graph isomorphism as quadratic optimization problems, which I derived and a student team tested on D-Wave’s Advantage2, and an honest look at how much of the work classical pruning does before the annealer starts.</span></li>
-    <li><span class="t">Computing education</span><span>Tools for teaching Turing machines, and how students use generative AI in computing courses.</span></li>
+    <li><span class="t">Computing education</span><span>How students learn to read and write precise mathematics, and how to make abstract machines concrete. My student Hassan El-Sheikha built <a href="https://docs.varphi-lang.com">Varphi</a>, a language and debugger for Turing machines inspired by the way I teach them; my CSC363 students use it, and we described it at WCCCE ’25 and ’26. At the 2026 CMS MathEd Meeting I presented three tasks for reading quantified statements, and the <a href="lessons/logic.html">Quantifier Gym</a> is their interactive companion. I also co-authored an ITiCSE ’26 study of the impact of students’ use of generative AI tools, and I review for CACE and Koli Calling.</span></li>
+    <li><span class="t">Computable structure theory</span><span>How much computational power does it take to find an isomorphism between two copies of a countable structure, and how complex must a sentence be to describe the structure completely? My thesis studied degrees of categoricity and the isomorphism problem; my most recent work, with M. Mirabi, studies the Scott complexity of trees of finite rank.</span></li>
+    <li><span class="t">Evaluating machine reasoning</span><span>Benchmarks whose answer keys come from running a verified toolchain, not from someone’s judgement: for example, asking language models to act as interpreters for programs in a student-built language, where every correct answer is produced by execution. In <i>Tracing or Guessing?</i>, with Z. Fan and H. El-Sheikha, a registered study found that Qwen2.5-14B scored 22.6% exact match when told to give only the answer and 78.4% when asked to write out a trace.</span><span class="meta">Manuscript, November 2026</span></li>
+    <li><span class="t">Vaught’s conjecture <span class="tag amber">Closed in 2026</span></span><span>Refuted in 2026, in its perfect-set form, by preprints with proofs formalized in Lean: first in infinitary logic, then in first-order logic, with exactly ℵ<sub>1</sub> countable models and no perfect set of them. It is a beautiful result. Knight first claimed a counterexample in 2002, and a later version of his argument became a proof once it was reworked and formalized with AI coding agents under close human direction. I worked on the conjecture in my MSc thesis and in a 2026 preprint on minimal counterexamples.</span><span class="links"><a href="https://arxiv.org/abs/2610.15217">Ackerman, Freer, Knight (October 2026)</a><a href="https://hexagonmath.org/2612.01919">Baldwin, Conant, Freitag, Harrison-Trainor, Terry (December 2026)</a><a href="https://hexagonmath.org/2612.02175">Ackerman, Freer, Knight (December 2026)</a></span></li>
   </ul>
 </section>
 
 <section class="section" aria-labelledby="pubH">
-  <h2 id="pubH">Publications</h2>
-  <h3>Peer-reviewed</h3>
+  <h2 id="pubH">Publications and preprints</h2>
+  <h3>Computing education</h3>
   <ul class="entries">
-    <li><span class="t">How Far Does Classical Pruning Carry Quantum-Annealed Graph Isomorphisms? An Advantage2 Case Study</span><span class="meta">M. Akhtar, D. Wrona, R. Chowdhury, <span class="me">M. A. Mahmoud</span> · IEEE Quantum Week (QCE ’26), QuBench Workshop · to appear</span></li>
     <li><span class="t">Investigating the Impact of Student Usage of Generative AI Tools in Computing Courses</span><span class="meta">V. Ramirez Osorio, I. Ben Haim, A. Ashraf, <span class="me">M. Mahmoud</span>, P. Dixon, B. Simion, M. Liut, A. Zavaleta Bernuy · ACM ITiCSE ’26, pp. 266–272 · 2026</span></li>
-    <li><span class="t">On Modern Tooling for Teaching Turing Machines</span><span class="meta">H. El-Sheikha, <span class="me">M. A. Mahmoud</span> · WCCCE ’26 · to appear</span></li>
-    <li><span class="t">Varphi: A Description Language for Turing Machines</span><span class="meta">H. El-Sheikha, <span class="me">M. A. Mahmoud</span> · WCCCE ’25 · 2025</span><span class="links"><a href="https://docs.varphi-lang.com">Varphi documentation</a></span></li>
-    <li><span class="t">Degrees of Categoricity of Trees and the Isomorphism Problem</span><span class="meta"><span class="me">M. A. Mahmoud</span> · <i>Mathematical Logic Quarterly</i> · 2019</span></li>
-    <li><span class="t">Degrees of Categoricity Above Limit Ordinals</span><span class="meta">B. F. Csima, M. Deveau, M. Harrison-Trainor, <span class="me">M. A. Mahmoud</span> · <i>Computability</i> · 2019</span></li>
-    <li><span class="t">On the Multi-modal Logic of Substitutions</span><span class="meta">T. S. Ahmed, <span class="me">M. A. Mahmoud</span> · <i>Studia Scientiarum Mathematicarum Hungarica</i> · 2019</span></li>
+    <li><span class="t">On Modern Tooling for Teaching Turing Machines</span><span class="meta">H. El-Sheikha, <span class="me">M. A. Mahmoud</span> · WCCCE ’26, Vancouver · 2026</span></li>
+    <li><span class="t">Varphi: A Description Language for Turing Machines</span><span class="meta">H. El-Sheikha, <span class="me">M. A. Mahmoud</span> · WCCCE ’25, Calgary · 2025</span><span class="links"><a href="https://doi.org/10.60770/wzt9-s649">doi:10.60770/wzt9-s649</a><a href="https://docs.varphi-lang.com">Varphi documentation</a></span></li>
   </ul>
-  <h3>Under review and preprints</h3>
+  <h3>Logic and computation</h3>
   <ul class="entries">
-    <li><span class="t">Scott Complexity of Trees of Finite Rank via Degrees of Categoricity</span><span class="meta"><span class="me">M. A. Mahmoud</span>, M. Mirabi · under review, <i>Journal of Symbolic Logic</i></span><span class="links"><a href="https://arxiv.org/abs/2606.27151">arXiv:2606.27151</a></span></li>
+    <li><span class="t">How Far Does Classical Pruning Carry Quantum-Annealed Graph Isomorphisms? An Advantage2 Case Study</span><span class="meta">M. Akhtar, D. Wrona, R. Chowdhury, <span class="me">M. A. Mahmoud</span> · IEEE Quantum Week (QCE ’26), QuBench Workshop, Toronto · 2026</span></li>
+    <li><span class="t">Degrees of Categoricity Above Limit Ordinals</span><span class="meta">B. F. Csima, M. Deveau, M. Harrison-Trainor, <span class="me">M. A. Mahmoud</span> · <i>Computability</i> 9(2), 127–137 · 2020</span><span class="links"><a href="https://doi.org/10.3233/COM-190254">doi:10.3233/COM-190254</a></span></li>
+    <li><span class="t">Degrees of Categoricity of Trees and the Isomorphism Problem</span><span class="meta"><span class="me">M. A. Mahmoud</span> · <i>Mathematical Logic Quarterly</i> 65(3), 293–304 · 2019</span></li>
+    <li><span class="t">On the Multi-Dimensional Modal Logic of Substitutions</span><span class="meta">T. S. Ahmed, <span class="me">M. A. Mahmoud</span> · <i>Studia Scientiarum Mathematicarum Hungarica</i> 56(4), 454–481 · 2019</span></li>
+  </ul>
+  <h3>Preprints and manuscripts</h3>
+  <ul class="entries">
+    <li><span class="t">Nash-Williams’ Orientation Theorems for Infinite Graphs</span><span class="meta">A. Assem, <span class="me">M. A. Mahmoud</span>, B. Miraftab · preprint · 2026</span><span class="links"><a href="https://arxiv.org/abs/2611.33366">arXiv:2611.33366</a></span></li>
+    <li><span class="t">Tracing or Guessing? How an Answer-Only Prompt Can Hide Program-Execution Ability in Language Models</span><span class="meta"><span class="me">M. A. Mahmoud</span>, Z. Fan, H. El-Sheikha · manuscript · 2026</span><span class="links"><a href="https://github.com/moassem89/tape-trials">Paper, code and data</a></span></li>
     <li><span class="t">ω<sub>1</sub>-Anchored Labels in Minimal Counterexamples to Vaught’s Conjecture: A Per-Witness Trichotomy and an Unconditional Stationary Dichotomy</span><span class="meta"><span class="me">M. A. Mahmoud</span> · preprint · 2026</span><span class="links"><a href="https://arxiv.org/abs/2608.15044">arXiv:2608.15044</a></span></li>
+    <li><span class="t">Scott Complexity of Trees of Finite Rank via Degrees of Categoricity</span><span class="meta"><span class="me">M. A. Mahmoud</span>, M. Mirabi · under review, <i>Journal of Symbolic Logic</i></span><span class="links"><a href="https://arxiv.org/abs/2606.27151">arXiv:2606.27151</a></span></li>
   </ul>
 </section>
 
@@ -83,7 +87,7 @@
   <a href="https://github.com/moassem89">GitHub</a>
   <a href="https://ca.linkedin.com/in/mohammad-mahmoud-phd-8002724b">LinkedIn</a>
   <a href="https://www.utm.utoronto.ca/math-cs-stats/people/mohammad-mahmoud">UTM profile</a>
-  <span class="stamp">Updated October 2026</span>
+  <span class="stamp">Updated December 2026</span>
 </div></footer>
 
 <script>
